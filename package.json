@@ -1,0 +1,44 @@
+{
+  "name": "bb-plugin-provider-usage-icons",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.50",
+    "bbPluginSdk": ">=0.6.157"
+  },
+  "bb": {
+    "name": "Provider Usage Icons",
+    "description": "Recognize Gemini, DeepSeek, Kimi, and OpenCode at a glance in Provider Usage. Their icons appear in the sidebar card and settings wherever the matching usage source is connected.",
+    "branding": {
+      "icon": "Shapes"
+    },
+    "app": "./app.tsx",
+    "server": "./server.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.157",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/docomoz/bb-plugin-provider-usage-icons.git"
+  },
+  "keywords": [
+    "bb-plugin",
+    "provider-icons",
+    "provider-usage",
+    "deepseek",
+    "gemini",
+    "kimi",
+    "opencode"
+  ],
+  "bbMarketplace": {
+    "category": "themes-and-appearance",
+    "screenshots": [
+      "./screenshots/provider-usage.jpg"
+    ]
+  }
+}
