@@ -15,12 +15,14 @@ type IconProps = { className?: string };
 function providerIcon(mark: Mark) {
   return function UsageIcon({ className }: IconProps) {
     const mask = `url("${marks[mark]}") center / contain no-repeat`;
+    // BB applies a blue tint to OpenCode through the icon wrapper.
+    const color = mark === "OpenCode" ? "var(--foreground, currentColor)" : "currentColor";
     return (
       <span
         aria-hidden="true"
         data-usage-mark={mark}
         className={className}
-        style={{ backgroundColor: "currentColor", mask, WebkitMask: mask }}
+        style={{ backgroundColor: color, mask, WebkitMask: mask }}
       />
     );
   };

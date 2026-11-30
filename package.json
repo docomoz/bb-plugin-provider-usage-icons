@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-provider-usage-icons",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -38,7 +38,8 @@
   "bbMarketplace": {
     "category": "themes-and-appearance",
     "screenshots": [
-      "./screenshots/provider-usage.jpg"
+      "./screenshots/provider-usage.jpg",
+      "./screenshots/opencode.jpg"
     ]
   }
 }
