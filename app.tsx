@@ -14,22 +14,14 @@ type IconProps = { className?: string };
 
 function providerIcon(mark: Mark) {
   return function UsageIcon({ className }: IconProps) {
-    if (mark === "OpenCode") {
-      return (
-        <span
-          aria-hidden="true"
-          data-usage-mark={mark}
-          className={className}
-          style={{
-            backgroundColor: "currentColor",
-            mask: `url("${marks[mark]}") center / contain no-repeat`,
-            WebkitMask: `url("${marks[mark]}") center / contain no-repeat`,
-          }}
-        />
-      );
-    }
+    const mask = `url("${marks[mark]}") center / contain no-repeat`;
     return (
-      <img aria-hidden="true" alt="" data-usage-mark={mark} className={className} src={marks[mark]} />
+      <span
+        aria-hidden="true"
+        data-usage-mark={mark}
+        className={className}
+        style={{ backgroundColor: "currentColor", mask, WebkitMask: mask }}
+      />
     );
   };
 }

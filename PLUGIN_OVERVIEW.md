@@ -1,6 +1,6 @@
 ## What you get
 
-Each supported provider has a distinct mark next to its name. In the sidebar card, the marks also identify the individual provider tabs. OpenCode’s monochrome mark follows the theme.
+Each supported provider has a distinct mark next to its name. In the sidebar card, the marks also identify the individual provider tabs. The monochrome marks follow the BB theme.
 
 ## Requirements
 
